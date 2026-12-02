@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.11.0` (2026-11-01)
-- **Last commit**: 2026-11-20
+- **Last commit**: 2026-12-02
 - **Assets in release**: 1
 
 ## Popularity
 
-- **Stars**: 5,100 · **Forks**: 165 · **Open issues**: 200 · **Contributors**: 57
+- **Stars**: 5,101 · **Forks**: 165 · **Open issues**: 200 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 309 · **Open PRs**: 2 · **Closed issues**: 194 · **Open issues**: 6 · **Commits**: 667
+- **Releases**: 45 · **Merged PRs**: 310 · **Open PRs**: 1 · **Closed issues**: 194 · **Open issues**: 6 · **Commits**: 668
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 1 | 2 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-02 | 1 | 5 | 1 | 1 | 0 | 6 |
-| 90d | 2026-09-02 | 3 | 11 | 1 | 2 | 0 | 12 |
-| last180d | 2026-06-04 | 6 | 23 | 1 | 5 | 0 | 26 |
-| 360d | 2025-12-06 | 11 | 64 | 1 | 10 | 2 | 90 |
-| last720d | 2024-12-11 | 22 | 103 | 2 | 33 | 3 | 138 |
+| 30d | 2026-11-02 | 0 | 3 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-03 | 1 | 6 | 0 | 1 | 0 | 7 |
+| 90d | 2026-09-03 | 3 | 12 | 0 | 2 | 0 | 13 |
+| last180d | 2026-06-05 | 6 | 24 | 0 | 5 | 0 | 27 |
+| 360d | 2025-12-07 | 11 | 65 | 0 | 10 | 2 | 91 |
+| last720d | 2024-12-12 | 22 | 104 | 1 | 33 | 3 | 139 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for forgit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T17:54:23Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:50:15Z._

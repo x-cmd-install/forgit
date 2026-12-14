@@ -26,7 +26,7 @@ Total: **2,787** lines of code across **24** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.4 / 10**
+Overall score: **4.3 / 10**
 
 Lowest-scoring checks:
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 0 | 2 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-14 | 1 | 6 | 1 | 0 | 0 | 4 |
-| 90d | 2026-09-14 | 2 | 9 | 1 | 1 | 0 | 9 |
-| last180d | 2026-06-16 | 6 | 22 | 1 | 4 | 0 | 23 |
-| 360d | 2025-12-18 | 11 | 60 | 1 | 10 | 2 | 86 |
-| last720d | 2024-12-23 | 22 | 103 | 2 | 33 | 3 | 137 |
+| 30d | 2026-11-14 | 0 | 2 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-15 | 1 | 6 | 1 | 0 | 0 | 4 |
+| 90d | 2026-09-15 | 2 | 9 | 1 | 1 | 0 | 9 |
+| last180d | 2026-06-17 | 6 | 22 | 1 | 4 | 0 | 23 |
+| 360d | 2025-12-19 | 11 | 60 | 1 | 10 | 2 | 86 |
+| last720d | 2024-12-24 | 22 | 103 | 2 | 33 | 3 | 137 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for forgit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:50:33Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:01:45Z._

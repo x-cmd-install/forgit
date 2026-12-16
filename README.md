@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 2 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-16 | 1 | 5 | 1 | 0 | 0 | 4 |
-| 90d | 2026-09-16 | 2 | 8 | 1 | 1 | 0 | 9 |
-| last180d | 2026-06-18 | 6 | 22 | 1 | 4 | 0 | 23 |
-| 360d | 2025-12-20 | 11 | 60 | 1 | 10 | 2 | 86 |
-| last720d | 2024-12-25 | 22 | 103 | 2 | 33 | 3 | 137 |
+| 30d | 2026-11-16 | 0 | 2 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-17 | 1 | 5 | 1 | 0 | 0 | 4 |
+| 90d | 2026-09-17 | 2 | 8 | 1 | 1 | 0 | 9 |
+| last180d | 2026-06-19 | 6 | 21 | 1 | 4 | 0 | 23 |
+| 360d | 2025-12-21 | 11 | 60 | 1 | 10 | 2 | 86 |
+| last720d | 2024-12-26 | 22 | 103 | 2 | 33 | 3 | 137 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for forgit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:55:20Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T14:45:43Z._

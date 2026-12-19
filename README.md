@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,101 · **Forks**: 163 · **Open issues**: 200 · **Contributors**: 57
+- **Stars**: 5,102 · **Forks**: 163 · **Open issues**: 200 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 310 · **Open PRs**: 2 · **Closed issues**: 194 · **Open issues**: 6 · **Commits**: 668
+- **Releases**: 45 · **Merged PRs**: 310 · **Open PRs**: 3 · **Closed issues**: 194 · **Open issues**: 6 · **Commits**: 668
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 2 | 1 | 0 | 0 | 3 |
-| last60d | 2026-10-19 | 1 | 4 | 1 | 0 | 0 | 4 |
-| 90d | 2026-09-19 | 2 | 8 | 1 | 1 | 0 | 9 |
-| last180d | 2026-06-21 | 6 | 21 | 1 | 4 | 0 | 23 |
-| 360d | 2025-12-23 | 11 | 60 | 1 | 10 | 2 | 86 |
-| last720d | 2024-12-28 | 22 | 103 | 2 | 32 | 3 | 137 |
+| 30d | 2026-11-19 | 0 | 1 | 2 | 0 | 0 | 3 |
+| last60d | 2026-10-20 | 1 | 4 | 2 | 0 | 0 | 4 |
+| 90d | 2026-09-20 | 2 | 8 | 2 | 1 | 0 | 9 |
+| last180d | 2026-06-22 | 6 | 20 | 2 | 4 | 0 | 23 |
+| 360d | 2025-12-24 | 11 | 60 | 2 | 10 | 2 | 86 |
+| last720d | 2024-12-29 | 22 | 102 | 3 | 32 | 3 | 137 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for forgit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:38:30Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:28:38Z._

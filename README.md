@@ -14,19 +14,19 @@ x install forgit
 
 ## Code insight
 
-Total: **2,787** lines of code across **24** files in the top 5 languages.
+Total: **2,790** lines of code across **24** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Bash | 1,662 | 240 | 202 | 2 |
-| Sh | 724 | 73 | 229 | 18 |
+| Sh | 727 | 73 | 229 | 18 |
 | Zsh | 205 | 17 | 43 | 1 |
 | Fish | 151 | 15 | 17 | 2 |
 | Toml | 45 | 34 | 3 | 1 |
 
 ## OpenSSF Scorecard
 
-Overall score: **4.3 / 10**
+Overall score: **4.2 / 10**
 
 Lowest-scoring checks:
 
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `26.11.0` (2026-11-01)
-- **Last commit**: 2026-12-02
+- **Last commit**: 2026-12-23
 - **Assets in release**: 1
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 45 · **Merged PRs**: 310 · **Open PRs**: 3 · **Closed issues**: 194 · **Open issues**: 6 · **Commits**: 668
+- **Releases**: 45 · **Merged PRs**: 311 · **Open PRs**: 2 · **Closed issues**: 194 · **Open issues**: 6 · **Commits**: 670
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 1 | 2 | 0 | 0 | 1 |
-| last60d | 2026-10-23 | 1 | 4 | 2 | 0 | 0 | 4 |
-| 90d | 2026-09-23 | 2 | 8 | 2 | 1 | 0 | 8 |
-| last180d | 2026-06-25 | 6 | 20 | 2 | 4 | 0 | 23 |
-| 360d | 2025-12-27 | 11 | 60 | 2 | 10 | 2 | 84 |
-| last720d | 2025-01-01 | 22 | 102 | 3 | 31 | 3 | 137 |
+| 30d | 2026-11-23 | 0 | 2 | 1 | 0 | 0 | 3 |
+| last60d | 2026-10-24 | 1 | 5 | 1 | 0 | 0 | 6 |
+| 90d | 2026-09-24 | 2 | 9 | 1 | 1 | 0 | 10 |
+| last180d | 2026-06-26 | 6 | 21 | 1 | 4 | 0 | 25 |
+| 360d | 2025-12-28 | 11 | 61 | 1 | 10 | 2 | 86 |
+| last720d | 2025-01-02 | 21 | 103 | 2 | 31 | 3 | 139 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for forgit lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:57Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:21:26Z._
